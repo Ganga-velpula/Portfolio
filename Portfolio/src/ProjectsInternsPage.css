@@ -1,0 +1,184 @@
+.items-list.interns-row {
+  flex-direction: row !important;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: stretch;
+  width: 100%;
+  gap: 2rem;
+}
+.items-list.interns-row .item-card {
+  width: 100%;
+  max-width: 400px;
+}
+.projects-interns-page {
+  width: 100%;
+  min-height: 100vh; /* always cover full screen height */
+  padding: 9rem 15rem;
+  background: #ffffff;
+  border-radius: 0; /* remove rounding so it stretches full */
+  box-shadow: none; /* optional, shadow removed for full width */
+  overflow-x: hidden;
+}
+
+.items-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  width: 100%;
+  padding: 0rem 1rem;
+}
+.items-list.single-item .item-card {
+  width: 100%;
+  max-width: 700px;
+}
+
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-bottom: 2.5rem;
+}
+
+.filter-buttons button {
+  padding: 0.7rem 2.2rem;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 25px;
+  background: #e0e7ff;
+  color: #1e3c72;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-buttons button:hover {
+  background: #1e3c72;
+  color: #fff;
+}
+
+/* .items-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+} */
+
+.item-card {
+  background: #f9f9f9;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  width: 320px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.2rem 1rem 1.5rem 1rem;
+  transition: box-shadow 0.2s;
+}
+
+.items-list.single-item .item-card {
+  width: 100%;
+  max-width: 700px;
+}
+
+.item-card:hover {
+  box-shadow: 0 6px 24px rgba(30,60,114,0.13);
+}
+
+.item-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.item-info h3 {
+  font-size: 1.2rem;
+  color: #1e3c72;
+  margin-bottom: 0.5rem;
+}
+
+.item-info p {
+  color: #444;
+  font-size: 1rem;
+}
+
+@media (max-width: 100%) {
+  .projects-interns-page {
+    width: 100%;
+    padding: 1rem 2rem;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .item-card {
+    width: 100%;
+    padding: 1rem 0.5rem 1.2rem 0.5rem;
+  }
+}
+
+/* General fix: prevent horizontal scroll */
+.projects-interns-page {
+  max-width: 100vw;      /* Force section to fit viewport */
+  overflow-x: hidden;    /* Hide horizontal overflow */
+  box-sizing: border-box;
+}
+
+
+
+
+
+
+/* Base style (applies to both) */
+.item-card {
+  background: #f9f9f9;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  width: 320px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.2rem 1rem 1.5rem 1rem;
+  transition: box-shadow 0.2s;
+}
+
+/* Special styling for projects */
+.project-card {
+  border-top: 4px solid #1e3c72;   /* Blue bar on top */
+  background: #f9f9f9;             /* Light bluish */
+}
+
+/* Special styling for interns */
+.intern-card {
+  border-top: 4px solid #228B22;   /* Green bar on top */
+  background: #f6fff9;  
+             /* Light greenish */
+}
+
+/* Default background (white) */
+.projects-interns-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 9rem 15rem;
+  background: #ffffff;
+  border-radius: 0;
+  box-shadow: none;
+  overflow-x: hidden;
+  max-width: 100vw;
+  box-sizing: border-box;
+}
+
+/* Background only when Interns filter is active */
+.projects-interns-page.interns-bg {
+  background: #f9f9f9; /* light green tint */
+  width: 100%;
+  padding: 9rem 30rem;
+}
+
+/* Background only when Projects filter is active (optional) */
+.projects-interns-page.projects-bg {
+  background: #f9f9f9; /* light blue tint */
+}
+
+

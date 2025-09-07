@@ -1,0 +1,189 @@
+/* Make the About section take full height and start below navbar */
+.about-fullscreen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+/* Main section styling */
+.about-section {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #ebe5e5, #cbcccf);
+
+}
+
+/* Push content below navbar */
+#about {
+  width: 100%;
+  margin: 0;
+  padding: 5rem 8rem;  /* Adjust for navbar height */
+ 
+
+  background: #f7f7f7;
+}
+
+/* Container */
+.about-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Image styling */
+.about-profile-img {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+  display: block;
+  margin: 0 auto; /* centers horizontally */
+  max-width: 100%;
+}
+.about-profile-img:hover {
+  transform: scale(1.05);
+}
+
+/* Texts */
+.about-title {
+  font-size: 3rem;
+  color: #0453e4;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+.about-heading {
+  font-size: 2.5rem;
+  color: #1e3c72;
+  margin-bottom: 1rem;
+}
+.about-description {
+  font-size: 1.4rem;
+  color: #444;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+/* Details */
+.about-details-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+  color: #8e0e0e;
+}
+.about-details-list li {
+  margin-bottom: 0.1rem;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: #333;
+}
+.about-details-list li strong {
+  color: #0047b9;
+}
+
+/* Hover effect */
+.about-section:hover {
+  transform: scale(1.01);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
+
+/* Technologies block */
+.about-technologies {
+  width: 100%;
+  text-align: center;
+  margin-top: 2.5rem;
+  color: blue;
+}
+.about-technologies h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1e3c72;
+  letter-spacing: 1px;
+}
+
+/* Resume button */
+.resume-btn {
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.5rem;
+  background: #1e3c72;
+  color: white;
+  font-weight: 600;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.resume-btn:hover {
+  background: #274c9b;
+}
+
+/* Skills Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* responsive */
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.skill-box {
+  background: #f1f4f9;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #333;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  background: #e3ebff;
+  color: #1e3c72;
+}
+/* Soft Skills */
+.about-softskills {
+  margin-top: 3rem;
+  text-align: center;
+}
+.softskills-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.softskills-list li {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  background: #f9f9f9;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.softskills-list li:hover {
+  transform: translateX(5px);
+  background: #eef3ff;
+  color: #1e3c72;
+}
